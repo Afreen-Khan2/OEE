@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sustainable Agricultural Waste Management</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #f2f7f2;
+            color: #2d3b2d;
+        }
+
+        /* NAVIGATION */
+        nav {
+            background: #1e4d2b;
+            color: white;
+            padding: 18px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav h2 {
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: .3s;
+        }
+
+        nav ul li a:hover {
+            color: #a8e6a3;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1400&q=80")
+                center/cover no-repeat;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            max-width: 700px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-top: 15px;
+            max-width: 600px;
+            opacity: 0.9;
+        }
+
+        .hero button {
+            margin-top: 30px;
+            padding: 12px 30px;
+            background: #4caf50;
+            border: none;
+            color: white;
+            font-size: 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: .3s;
+        }
+
+        .hero button:hover {
+            background: #3c8e40;
+        }
+
+        /* FEATURES */
+        .section {
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+
+        .grid {
+            margin-top: 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: .3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card i {
+            font-size: 50px;
+            margin-bottom: 15px;
+            color: #4caf50;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            background: #1e4d2b;
+            color: white;
+            padding: 20px;
+            margin-top: 60px;
+        }
+
+        /* POPUP */
+        #popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        #popup button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #4caf50;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <h2>Sustainable Agriculture</h2>
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#solutions">Solutions</a></li>
+            <li><a href="#benefits">Benefits</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <h1>Sustainable Agricultural Waste Management System</h1>
+        <p>Transforming farm waste into valuable resources through eco-friendly, innovative, and sustainable solutions.</p>
+        <button onclick="openPopup()">Learn More</button>
+    </section>
+
+    <!-- SOLUTIONS -->
+    <section class="section" id="solutions">
+        <h2>Our Eco-Friendly Solutions</h2>
+        <p>Smart, green, and sustainable processes to manage agricultural waste efficiently.</p>
+
+        <div class="grid">
+            <div class="card">
+                <i>♻️</i>
+                <h3>Recycling Organic Waste</h3>
+                <p>Turn crop residues, leaves, and waste into valuable compost and bio-products.</p>
+            </div>
+
+            <div class="card">
+                <i>🔥</i>
+                <h3>Biomass Energy Generation</h3>
+                <p>Convert agricultural waste into clean bioenergy to power farming communities.</p>
+            </div>
+
+            <div class="card">
+                <i>🌱</i>
+                <h3>Natural Fertilizer Production</h3>
+                <p>Reduce chemical use by making nutrient-rich fertilizers from organic waste.</p>
+            </div>
+
+            <div class="card">
+                <i>🛰️</i>
+                <h3>Smart Waste Monitoring</h3>
+                <p>Use IoT sensors and real-time analytics to track waste and optimize usage.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BENEFITS -->
+    <section class="section" id="benefits">
+        <h2>Why Sustainable Waste Management?</h2>
+
+        <div class="grid">
+            <div class="card">
+                <i>🌍</i>
+                <h3>Environmental Protection</h3>
+                <p>Prevents pollution and promotes soil health for long-term sustainability.</p>
+            </div>
+
+            <div class="card">
+                <i>💰</i>
+                <h3>Cost Savings</h3>
+                <p>Reduce input costs with composting and renewable bioenergy sources.</p>
+            </div>
+
+            <div class="card">
+                <i>🧑‍🌾</i>
+                <h3>Better Yield</h3>
+                <p>Healthier soil leads to better crop growth and sustainable productivity.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- POPUP -->
+    <div id="popup">
+        <h3>About Our Mission</h3>
+        <p>We aim to convert farm waste into opportunities that benefit farmers, the community, and the environment.</p>
+        <button onclick="closePopup()">Close</button>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2025 Sustainable Agriculture Initiative</p>
+    </footer>
+
+    <script>
+        function openPopup() {
+            document.getElementById("popup").style.display = "block";
+        }
+
+        function closePopup() {
+            document.getElementById("popup").style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
